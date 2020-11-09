@@ -8,21 +8,21 @@ When you start your computer:
 - The BIOS checks for the value `0x55AA` at the end.
 - The BIOS moves the 512 bytes to the address `0x7C00` and runs it.
 
-That 512 bytes is known as a boot loader.
+That 512 bytes is known as a boot sector or boot loader.
 
 ## The boot loader purpose
 
 - It loads the actual operating system code into memory.
-- It changes the CPU into protected mode.
+- It changes the CPU into protected mode (long mode in our case).
 - It then runs the operating system code.
 
 ## Note
 
-- At boot time the CPU runs in 16 bit real mode.
+- At boot time the CPU runs in 16-bits real mode.
 
 ## Boot loader code
 
-Check [boot.asm](boot.asm)
+Check [boot.asm](boot/boot.asm)
 
 ## Emulator
 
@@ -31,4 +31,4 @@ See tutorial [here]() on how to set them up.
 
 ## Code
 
-The code is in [FASM](https://flatassembler.net) syntax.
+The assembly code is in [FASM](https://flatassembler.net) syntax.
