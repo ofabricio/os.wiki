@@ -1,5 +1,3 @@
-# Installing cross-compiler for Windows
-
 First install WSL:
 
 1. Open **Windows Store**. Seach for **Ubuntu LTS** and install it.
