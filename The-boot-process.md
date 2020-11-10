@@ -16,7 +16,3 @@ That 512 bytes is known as _boot sector_ or _boot loader_.
 ### Note
 
 - At boot time the CPU runs in 16-bits real mode.
-
-### Boot loader code
-
-Check [boot.asm](boot/boot.asm)
